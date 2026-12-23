@@ -5,6 +5,7 @@ iOS 앱 **INDRA**의 App Store 지원 페이지와 개인정보 처리방침입�
 
 - 지원: `index.html`
 - 개인정보 처리방침: `privacy.html`
+- 다운로드 랜딩 페이지: `download.html`
 
 ## 고칠 때
 
