@@ -27,12 +27,13 @@
 
   <style>
     :root {
-      --bg: #08090c;
-      --text-primary: #f5f7fa;
-      --text-secondary: #9aa3b2;
-      --text-muted: #677082;
+      --bg: #050a14;
+      --brand-navy: #071e3d;
+      --text-primary: #f5f8fc;
+      --text-secondary: #9fb1c8;
+      --text-muted: #687a92;
       --accent: #ffffff;
-      --accent-text: #08090c;
+      --accent-text: #071e3d;
     }
 
     * {
@@ -56,51 +57,57 @@
       align-items: center;
       justify-content: center;
       background-image:
-        radial-gradient(circle at 50% -10%, rgba(120, 140, 255, 0.16), transparent 48%),
-        radial-gradient(circle at 85% 30%, rgba(255, 110, 140, 0.08), transparent 40%);
+        radial-gradient(circle at 50% 18%, rgba(16, 62, 124, 0.36), transparent 54%),
+        radial-gradient(circle at 50% 100%, rgba(7, 30, 61, 0.28), transparent 55%);
     }
 
     .container {
       width: 100%;
-      max-width: 420px;
+      max-width: 400px;
       margin: 0 auto;
-      padding: calc(28px + env(safe-area-inset-top)) 20px calc(28px + env(safe-area-inset-bottom));
+      padding: calc(28px + env(safe-area-inset-top)) 22px calc(28px + env(safe-area-inset-bottom));
       text-align: center;
     }
 
     .app-icon {
-      width: 68px;
-      height: 68px;
-      margin: 0 auto 18px;
-      border-radius: 17px;
+      width: 78px;
+      height: 78px;
+      margin: 0 auto 20px;
+      border-radius: 19px;
       overflow: hidden;
-      background: #081b39;
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+      background: var(--brand-navy);
+      border: 1px solid rgba(219, 231, 244, 0.16);
+      box-shadow:
+        0 18px 42px rgba(0, 0, 0, 0.52),
+        0 0 0 1px rgba(7, 30, 61, 0.6);
     }
 
     .app-icon img {
       width: 100%;
       height: 100%;
       display: block;
-      object-fit: cover;
     }
 
-    h1 {
-      font-size: 20px;
-      font-weight: 700;
-      letter-spacing: 0.16em;
-      padding-left: 0.16em;
-      color: var(--text-primary);
-      margin-bottom: 10px;
+    .wordmark {
+      margin: 0 0 14px;
+      line-height: 0;
+      display: flex;
+      justify-content: center;
+    }
+
+    .wordmark img {
+      height: 28px;
+      width: auto;
+      display: block;
     }
 
     .tagline {
       font-size: 15.5px;
       color: var(--text-secondary);
       line-height: 1.55;
+      letter-spacing: -0.015em;
       word-break: keep-all;
-      margin-bottom: 32px;
+      margin-bottom: 34px;
     }
 
     .cta-btn {
@@ -116,8 +123,8 @@
       text-decoration: none;
       font-size: 16px;
       font-weight: 700;
-      letter-spacing: -0.01em;
-      box-shadow: 0 10px 30px rgba(255, 255, 255, 0.12);
+      letter-spacing: -0.015em;
+      box-shadow: 0 12px 32px rgba(223, 234, 246, 0.14);
       transition: transform 0.14s ease, opacity 0.14s ease;
     }
 
@@ -136,9 +143,11 @@
 <body>
   <main class="container">
     <div class="app-icon">
-      <img src="assets/indra-icon-192.png" alt="INDRA" width="68" height="68" />
+      <img src="assets/indra-app-icon.svg" alt="INDRA 앱 아이콘" width="78" height="78" />
     </div>
-    <h1>INDRA</h1>
+    <h1 class="wordmark">
+      <img src="assets/indra-wordmark-white.png" alt="INDRA" width="100" height="28" />
+    </h1>
     <p class="tagline">매일 자동으로 쌓이는<br />Apple Music 청취 기록</p>
 
     <a
